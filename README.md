@@ -15,7 +15,7 @@
 
 :memo: To round out your professional environment, we will also look at how you can incorporate the following automated tools if committing your project to GitHub:
 
-* **.gitnore** - Tell Git which files and folders should not be committed to GitHub.
+* **.gitignore** - Tell Git which files and folders should not be committed to GitHub.
 * **Linter Runner**: Use [pre-commit](https://pre-commit.com/) hooks to block unformatted code from entering your git history.
 * **CI/CD Automation**: Implement [GitHub Actions](https://github.com/features/actions) using the `lucasg/setup-cmake` and `run-vcpkg` tasks to format, check, build, and test your program on every push.
 * **Sanitizers**: Append `-fsanitize=address,undefined` flag parameters to your debug build configurations to catch runtime memory corruption instantly. 
